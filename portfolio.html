@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="./portfolio.css">
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+</style>
+<script src="./portfolio.js"></script>
+</head>
+<body>
+
+  <section id="about">
+   <header class="header">
+        <a href="#" class="logo"><span><b>Lakshya A</b></span></a>
+      <nav class="links">
+        <a href="#about">About</a>
+
+        <a href="#skills">Skills</a>
+
+        <a href="#project">Projects</a>
+
+        <a href="#education">Education</a>
+
+        <a href="#contact"><button class="btn">Contact me</button></a>
+    
+    </nav>
+   </header>
+  <hr class="line">
+  <div class="about-section">
+  <div class="text-block">
+  <h1 class="name"><b>Hello! I'm Lakshya A,</b></h1><br>
+  <h2 class="course"><b>I'm a Web Developer.</b></h2><br> 
+  <p class="about">Skilled in HTML, CSS, and JavaScript, focused on building responsive and clean websites.
+  I enjoy structuring layouts, styling components, and making designs come alive with code.
+  I believe in continuous learning and building things that work well across devices.
+  </p>
+  </div>
+   <div class="profile"><img id="photo" src="./linked.jpg" alt="profile image"></div>
+  </div>
+   <center><a href="project/project 1/lakshya-resume 1.pdf"><button class="resume-btn">Check resume</button></a></center>
+  </section>
+
+  <section id="skills">
+
+    <div class="skills">Skills</div>
+
+  <p class="s">" Here are some of my skills in few areas I've been focusing on and improving:”</p> 
+  <div class="skills-section">
+    <div class="overdiv">
+    <div class="indiv"><img src="./image.png" class="icon"><p>
+"I picked up how to build simple web pages using HTML—it's like learning the skeleton of a website. Super fun figuring out how tags work!"
+</p></div>
+    <div class="indiv"><img src="./css.webp" class="icon"><p>"CSS is used to control the visual presentation of HTML content. I’ve learned how to style web pages by manipulating colors, layouts, fonts, and spacing, creating visually engaging and responsive designs."</p></div>
+    <div class="indiv"><img src="./js.webp" class="icon"><p>"JavaScript is a programming language that adds dynamic behavior to websites. I’ve learned how to write scripts that respond to user interactions, validate forms, and manipulate the DOM to enhance functionality."</p></div>
+    <div class="indiv"><img src="./jquery-128.webp" class="icon"><p>"jQuery is a fast, lightweight JavaScript library that simplifies DOM manipulation and event handling. I’ve learned how to use its concise syntax to create interactive web elements with greater ease and efficiency.</p></div>
+    <div class="indiv"><img src="./boot.png"class="icon"><p>"Bootstrap is a front-end framework that provides pre-designed components and a responsive grid system. I’ve learned to build modern, mobile-friendly websites more quickly by using its structured classes and utilities."</p></div>
+    </div>
+  </div>
+
+  </section>
+  
+  <section id="education">
+  <div class="education">Education</div>
+  <center>
+  <div class="outer-box">
+  <div class="education-box">
+    <h3>SSLC</h3>
+    <p>Sacred Heart Matriculation Higher Secondary School</p>
+    <p>Year: 2019 <br> Grade: 78.4%</p>
+  </div>
+  <div class="education-box">
+    <h3>HSC</h3>
+    <p>Sacred Heart Matriculation Higher Secondary School</p>
+    <p>Year: 2021 <br> Grade: 83.5%</p>
+  </div>
+  <div class="education-box">
+    <h3>Bachelor's Of Engineering</h3>
+    <p>Loyola Institute Of Technology And Science</p>
+    <p>Year: 2021-2025 <br> Grade: 8.2 Cgpa</p>
+  </div>
+</div>
+  </center>
+  </section>
+
+  <section id="contact">
+    <div class="contact">Contact Me</div>
+    <center>
+    <div class="contact-container">
+    <form class="cs">
+      <label for="name">Name:
+    <input type="text" placeholder="Your Name" class="input" required /></label><br>
+    <label for="email">Email:
+    <input type="email" placeholder="Email Address" class="input" required /></label><br>
+    <textarea placeholder="Description" name="message"  class="inputs" required></textarea></label><br>
+    <center><button type="submit" class="submit-btn" onclick="contact()">Send Message!</button><br></center>
+  </form>
+    </div>
+    </center>
+
+    <center>
+    <div class="contact-icon">
+      <a href="https://www.linkedin.com/in/lakshya-george/" target="_blank">
+        <img src="./linkedin.png" alt="linkedin">
+      </a>
+      <a href="mailto:lakshyageorge775@gmail.com" target="_blank">
+      <img src="./Gmail.webp" alt="gmail">
+    </a>
+    <a href="" target="_blank">
+    <img src="./message.webp" alt="sms"></a>
+    <a href="9345760511" target="_blank">
+      <img src="./phone.webp" alt="call">
+    </a>
+    </div>
+    <p class="final">Elevating the digital experience!</p>
+    </center>
+  </section>
+</body>
+</html>
